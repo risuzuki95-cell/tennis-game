@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>虫退治シューティング</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        <div class="ui">
+            <div>SCORE: <span id="score">0</span></div>
+            <div>LIVES: <span id="lives">3</span></div>
+        </div>
+        <div class="game-over" id="gameOver">
+            <h1>GAME OVER</h1>
+            <div class="reason" id="gameOverReason"></div>
+            <p>SCORE: <span id="finalScore">0</span></p>
+            <button onclick="restartGame()">RESTART</button>
+        </div>
+        <div class="loading" id="loading">Loading...</div>
+        <div class="instructions">
+            移動: 矢印キー / WASD<br>
+            虫を手で潰せ！ただし人間に触れてはダメ！
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
